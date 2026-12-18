@@ -1,5 +1,9 @@
 # Shatter Shards
+[![Download Game](https://img.shields.io/badge/Download-Windows%20v1.0.0-2ea44f?style=for-the-badge&logo=github)](https://github.com/PRATYAKSHA-PRASAD/Shatter_Shards/releases/download/v1.0.0/Shatter-Shards-Windows-v1.0.0.zip)
 
+**Platform:** Windows | **Size:** 34.71 MB | **Version:** 1.0.0
+
+Extract the ZIP and run `Shatter Shards.exe`. Press `Alt + Enter` to toggle fullscreen.
 **Unity · C# · 3D Arcade Game**  
 Pratyaksha Prasad · IIT Patna · November 2025
 
